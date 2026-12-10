@@ -4,14 +4,14 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Hosting SA-MP | Faqihal Store</title>
-<meta content="Pilihan paket hosting SA-MP Standard dan AMD EPYC untuk server roleplay dan komunitas gaming." name="description"/>
-<meta content="Faqihal Store, hosting SA-MP, hosting SAMP Indonesia, VPS EPYC, VPS EPYC, jasa Build Server SA-MP, jasa build server roleplay, mapping SA-MP, GameMode SA-MP" name="keywords"/>
+<meta content="Pilihan paket hosting SA-MP Budget Xeon Gold dan High Ryzen untuk server roleplay dan komunitas gaming." name="description"/>
+<meta content="Faqihal Store, hosting SA-MP, hosting SAMP Indonesia, VPS Ryzen & Xeon Gold, jasa Build Server SA-MP, jasa build server roleplay, mapping SA-MP, GameMode SA-MP" name="keywords"/>
 <meta content="index, follow, max-image-preview:large" name="robots"/>
 <meta content="#0a0e17" name="theme-color"/>
 <meta content="website" property="og:type"/>
 <meta content="Faqihal Store" property="og:site_name"/>
 <meta content="Faqihal Store | Hosting SA-MP, VPS &amp; Jasa Build Server" property="og:title"/>
-<meta content="Hosting SA-MP, VPS EPYC &amp; EPYC, build server roleplay, mapping, GameMode, dan setup server. Temukan layanan Faqihal Store." property="og:description"/>
+<meta content="Hosting SA-MP, VPS Ryzen &amp; Xeon Gold, build server roleplay, mapping, GameMode, dan setup server. Temukan layanan Faqihal Store." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <script type="application/ld+json">
   {
@@ -495,7 +495,7 @@
     }
   
 /* FA STORE / FAQIHALSAMP-INSPIRED MODERN HOSTING CARDS */
-.container#samp,.container#epyc{max-width:1160px;padding-top:22px}
+.container#samp,.container#ryzen{max-width:1160px;padding-top:22px}
 .section-header{margin-bottom:28px}
 .section-header h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.8px;margin-bottom:8px}
 .section-header>p{max-width:720px;color:var(--text-muted);font-size:15px}
@@ -652,6 +652,23 @@ body::before {
     border-radius: 12px;
   }
 }
+
+/* Two-way SA:MP hosting selector inspired by modern product catalogues */
+.hosting-choice-wrap{max-width:1160px;margin:34px auto 46px;padding:0 22px}
+.hosting-choice-heading{margin-bottom:20px}.hosting-choice-heading h2{margin:7px 0 8px;color:#f8fafc;font-size:clamp(25px,3vw,35px);letter-spacing:-.8px}.hosting-choice-heading p{color:#9eacc0;font-size:14px;line-height:1.7}
+.hosting-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.hosting-choice-card{position:relative;isolation:isolate;display:flex;min-height:230px;align-items:center;justify-content:space-between;gap:10px;overflow:hidden;padding:25px;border:1px solid rgba(148,163,184,.17);border-radius:21px;background:radial-gradient(ellipse at 80% 45%,rgba(148,163,184,.12),transparent 44%),linear-gradient(135deg,#182131,#0d1420 78%);text-decoration:none;color:#f8fafc;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.hosting-choice-card:hover{transform:translateY(-4px);border-color:rgba(245,189,24,.55);box-shadow:0 18px 45px rgba(0,0,0,.24)}
+.hosting-choice-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;background-image:linear-gradient(rgba(148,163,184,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.08) 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(90deg,transparent,#000)}
+.choice-copy{position:relative;z-index:2;max-width:64%}.choice-label{color:#b8c5d6;font-size:10px;font-weight:800;letter-spacing:1.3px}.hosting-choice-card h3{margin:12px 0 9px;font-size:clamp(23px,2.8vw,32px);line-height:1.08;letter-spacing:-.8px}.hosting-choice-card h3 span{display:block;color:#f5bd18}.hosting-choice-card p{margin:0;color:#aab8cb;font-size:12px;line-height:1.7}.choice-link{display:inline-flex;gap:10px;align-items:center;margin-top:18px;color:#f5bd18;font-size:12px;font-weight:800}.choice-link b{font-size:18px;transition:transform .2s}.hosting-choice-card:hover .choice-link b{transform:translateX(4px)}
+.xeon-choice{border-color:rgba(148,163,184,.22);background:radial-gradient(ellipse at 82% 45%,rgba(148,163,184,.15),transparent 42%),linear-gradient(135deg,#1b2636,#0b111c 78%)}
+.choice-chip{flex:0 0 118px;width:118px;height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(203,213,225,.32);border-radius:20px;background:linear-gradient(145deg,#354052,#111827 70%);box-shadow:0 16px 35px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.12);transform:rotate(7deg)}.choice-chip span{font-size:9px;letter-spacing:2px;color:#cbd5e1}.choice-chip strong{font-size:22px;letter-spacing:-1px;color:#f8fafc}.choice-chip small{font-size:10px;letter-spacing:3px;color:#f5bd18;font-weight:900}
+.ryzen-choice{border-color:rgba(245,189,24,.25);background:radial-gradient(ellipse at 80% 45%,rgba(245,189,24,.16),transparent 46%),linear-gradient(135deg,#211d13,#0b111c 78%)}.choice-ryzen-image{width:43%;max-width:245px;max-height:175px;object-fit:contain;flex:0 0 auto;border-radius:12px;filter:drop-shadow(0 15px 23px rgba(245,189,24,.16))}
+@media(max-width:720px){.hosting-choice-wrap{padding:0 17px;margin:26px auto 35px}.hosting-choice-grid{grid-template-columns:1fr;gap:13px}.hosting-choice-card{min-height:205px;padding:20px}.choice-copy{max-width:66%}.choice-chip{flex-basis:98px;width:98px;height:98px}.choice-ryzen-image{width:39%;max-height:145px}.hosting-choice-card h3{font-size:25px}}
+@media(max-width:380px){.hosting-choice-card{padding:17px}.choice-chip{flex-basis:82px;width:82px;height:82px}.choice-chip strong{font-size:18px}.hosting-choice-card p{font-size:11px}}
+
+.package-description{margin:7px 0 12px;color:#94a3b8;font-size:12px;line-height:1.65}.item-specs{row-gap:8px}
+.order-actions{display:flex;gap:8px;flex-wrap:wrap}.order-actions .btn-buy{flex:1;text-align:center;min-width:110px}.order-actions .btn-discord{background:#5865F2;color:#fff}
 </style>
 <style>
 nav a[aria-current="page"]{color:#b6e36b!important}
@@ -687,9 +704,9 @@ main{min-height:65vh}
 .visual-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:27px}.visual-metrics>div{min-width:0;padding:13px 10px;border:1px solid rgba(148,163,184,.13);border-radius:10px;background:rgba(255,255,255,.025)}.visual-metrics span,.visual-metrics strong,.visual-metrics small{display:block}.visual-metrics span{color:#7f8da1;font-size:8px;font-weight:800;letter-spacing:1px}.visual-metrics strong{margin-top:5px;color:#f8fafc;font-size:17px;letter-spacing:-.4px}.visual-metrics small{margin-top:2px;color:#8b98aa;font-size:9px;line-height:1.4}.visual-bottomline{display:flex;align-items:center;gap:8px;margin-top:21px;padding-top:14px;border-top:1px solid rgba(148,163,184,.12);color:#77869a;font-size:8px;font-weight:800;letter-spacing:1.3px}.visual-bottomline>span:last-child{margin-left:auto;color:var(--accent)}.pulse-line{width:19px;height:2px;background:var(--accent);box-shadow:0 0 10px rgba(245,189,24,.6)}
 .samp-hero-foot{position:relative;z-index:1;max-width:1160px;margin:48px auto 0;padding-top:18px;border-top:1px solid rgba(148,163,184,.12);display:flex;align-items:center;gap:22px;color:#748196;font-size:9px;font-weight:800;letter-spacing:1.4px}.foot-line{height:1px;flex:1;background:linear-gradient(90deg,rgba(148,163,184,.25),transparent)}
 .samp-performance.container{max-width:1160px;margin:64px auto 54px;padding:0 22px}.performance-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:24px}.performance-heading h2{margin-top:10px;font-size:clamp(25px,3vw,34px);letter-spacing:-1px;line-height:1.2}.performance-heading>p{max-width:440px;color:var(--text-muted);font-size:13px;line-height:1.8}.performance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.performance-card{position:relative;min-width:0;padding:22px 20px 24px;border:1px solid rgba(148,163,184,.15);border-radius:14px;background:linear-gradient(145deg,rgba(20,29,43,.9),rgba(12,17,27,.95));transition:transform .2s,border-color .2s,background .2s}.performance-card:hover{transform:translateY(-4px);border-color:rgba(245,189,24,.42);background:linear-gradient(145deg,rgba(27,35,48,.98),rgba(12,17,27,.98))}.perf-icon{display:flex;align-items:center;justify-content:center;width:43px;height:43px;margin-bottom:19px;border:1px solid rgba(245,189,24,.28);border-radius:12px;background:rgba(245,189,24,.07);color:var(--accent)}.perf-number{display:block;color:#78869b;font-size:9px;font-weight:850;letter-spacing:1.2px}.performance-card h3{margin-top:8px;color:#f1f5f9;font-size:16px;font-weight:800}.performance-card p{margin-top:8px;color:#94a3b8;font-size:12px;line-height:1.8}
-.container#samp,.container#epyc{scroll-margin-top:90px}.container#samp{margin-top:46px}.container#epyc{margin-top:10px}.container#samp .section-header h2,.container#epyc .section-header h2{font-size:clamp(26px,3vw,36px)}
+.container#samp,.container#ryzen{scroll-margin-top:90px}.container#samp{margin-top:46px}.container#ryzen{margin-top:10px}.container#samp .section-header h2,.container#ryzen .section-header h2{font-size:clamp(26px,3vw,36px)}
 @media(max-width:900px){.samp-hero-inner{grid-template-columns:1fr;gap:28px;max-width:760px}.samp-hero-copy{padding-bottom:0}.samp-hero-visual{max-width:600px;width:100%;margin:0 auto}.samp-hero-foot{max-width:760px}.performance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.performance-heading{align-items:flex-start;flex-direction:column;gap:12px}.performance-heading>p{max-width:680px}}
-@media(max-width:600px){.samp-product-hero{padding:50px 17px 18px}.samp-hero-copy h1{font-size:38px;letter-spacing:-1.5px}.samp-hero-copy>p{font-size:13px}.hero-pills{gap:7px}.hero-pills span{font-size:10px;padding:7px 8px}.samp-hero-actions{display:grid;grid-template-columns:1fr}.samp-hero-visual{padding:17px}.visual-metrics{gap:6px}.visual-metrics>div{padding:11px 8px}.visual-metrics strong{font-size:15px}.visual-metrics small{font-size:8px}.samp-hero-foot{gap:12px;flex-wrap:wrap;font-size:8px}.samp-performance.container{margin-top:42px;padding:0 17px}.performance-grid{grid-template-columns:1fr}.performance-card{padding:19px}.container#samp,.container#epyc{padding-left:17px;padding-right:17px}.item-title:before{width:32px;height:32px}}
+@media(max-width:600px){.samp-product-hero{padding:50px 17px 18px}.samp-hero-copy h1{font-size:38px;letter-spacing:-1.5px}.samp-hero-copy>p{font-size:13px}.hero-pills{gap:7px}.hero-pills span{font-size:10px;padding:7px 8px}.samp-hero-actions{display:grid;grid-template-columns:1fr}.samp-hero-visual{padding:17px}.visual-metrics{gap:6px}.visual-metrics>div{padding:11px 8px}.visual-metrics strong{font-size:15px}.visual-metrics small{font-size:8px}.samp-hero-foot{gap:12px;flex-wrap:wrap;font-size:8px}.samp-performance.container{margin-top:42px;padding:0 17px}.performance-grid{grid-template-columns:1fr}.performance-card{padding:19px}.container#samp,.container#ryzen{padding-left:17px;padding-right:17px}.item-title:before{width:32px;height:32px}}
 </style>
 
 <style>
@@ -920,7 +937,19 @@ img{max-width:100%}
   <div class="samp-hero-foot"><span>PERFORMANCE</span><span>RELIABILITY</span><span>COMMUNITY READY</span><span class="foot-line"></span></div>
 </section>
 
-<section class="cpu-spotlight epyc"><div class="cpu-spotlight-inner"><div><span class="cpu-kicker">✦ HOSTING • SERVER GRADE</span><h2>Hosting Powered by<br><span>AMD EPYC</span></h2><p class="cpu-intro">Performa server kelas enterprise untuk hosting SA-MP yang stabil, responsif, dan siap berkembang bersama komunitas.</p></div><img class="cpu-art" src="/amd-epyc.png" alt="Ilustrasi prosesor AMD EPYC modern" loading="lazy"></div></section>
+<section class="hosting-choice-wrap" aria-labelledby="hosting-choice-title">
+  <div class="hosting-choice-heading"><span class="section-eyebrow">PILIH JENIS HOSTING</span><h2 id="hosting-choice-title">Temukan Hosting SA:MP yang Tepat</h2><p>Pilih performa yang sesuai dengan kebutuhan server dan komunitas kamu.</p></div>
+  <div class="hosting-choice-grid">
+    <a class="hosting-choice-card xeon-choice" href="#samp">
+      <div class="choice-copy"><span class="choice-label">01 / HEMAT &amp; STABIL</span><h3>Budget <span>Xeon Gold</span></h3><p>Solusi ekonomis untuk memulai server SA:MP dan komunitas yang sedang berkembang.</p><span class="choice-link">Lihat Paket <b>→</b></span></div>
+      <div class="choice-chip xeon-chip" aria-hidden="true"><span>INTEL</span><strong>XEON</strong><small>GOLD</small></div>
+    </a>
+    <a class="hosting-choice-card ryzen-choice" href="#ryzen">
+      <div class="choice-copy"><span class="choice-label">02 / HIGH PERFORMANCE</span><h3>High <span>Ryzen</span></h3><p>Performa responsif untuk server dengan gamemode, plugin, dan aktivitas pemain lebih padat.</p><span class="choice-link">Lihat Paket <b>→</b></span></div>
+      <img class="choice-ryzen-image" src="/amd-ryzen.png" alt="Prosesor AMD Ryzen" loading="eager" onerror="this.onerror=null;this.src='amd-ryzen.png';">
+    </a>
+  </div>
+</section>
 
 <section class="samp-performance container">
   <div class="performance-heading">
@@ -936,124 +965,188 @@ img{max-width:100%}
 </section>
 <div class="container" id="samp">
 <div class="section-header">
-<h2>Hosting SA-MP Standard</h2>
-<p>Paket hosting khusus SA-MP dengan performa stabil dan harga ramah di kantong.</p>
-
+<h2>Hosting SA-MP Budget Xeon Gold</h2>
+<p>Pilihan paket Xeon Gold dengan AntiDDoS Basic. Tersedia dalam tiga pilihan kapasitas slot.</p>
 </div>
 <div class="price-list">
 <div class="list-item">
 <div class="item-info">
-<div class="item-title">Paket SA-MP 1</div>
+<div class="item-title">15 Slot</div>
+<p class="package-description">Paket hemat untuk server SA:MP kecil.</p>
 <div class="item-specs">
-<span class="spec-tag">15 Slots</span>
-<span class="spec-tag">CPU 50%</span>
-<span class="spec-tag">RAM 1GB</span>
-<span class="spec-tag">PORT VOICE</span>
-<span class="spec-tag">SINGAPORE</span>
-<span class="spec-tag">Private File</span>
+<span class="spec-tag">15 Slot</span>
+<span class="spec-tag">Intel Xeon Gold</span>
+<span class="spec-tag">AntiDDoS Basic</span>
+<span class="spec-tag">Singapore</span>
 </div>
 </div>
 <div class="item-price">
-<div class="price-amount">Rp 15.000</div>
+<div class="price-amount">Rp15.000</div>
 <div class="price-period">/ bulan</div>
 </div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." rel="noopener noreferrer" target="_blank">Order Paket</a>
-</div>
-<div class="list-item featured">
-<div class="item-info">
-<div class="item-title">
-            Paket SA-MP 2 <span class="badge-populer">Populer</span>
-</div>
-<div class="item-specs">
-<span class="spec-tag">30 Slots</span>
-<span class="spec-tag">CPU 100%</span>
-<span class="spec-tag">RAM 1GB</span>
-<span class="spec-tag">PORT VOICE</span>
-<span class="spec-tag">SINGAPORE</span>
-<span class="spec-tag">Private File</span>
-</div>
-</div>
-<div class="item-price">
-<div class="price-amount">Rp 28.000</div>
-<div class="price-period">/ bulan</div>
-</div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." rel="noopener noreferrer" target="_blank">Order Paket</a>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP Budget Xeon Gold 15 Slot." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
 </div>
 <div class="list-item">
 <div class="item-info">
-<div class="item-title">Paket SA-MP 3</div>
+<div class="item-title">30 Slot</div>
+<p class="package-description">Pilihan seimbang untuk komunitas yang mulai berkembang.</p>
 <div class="item-specs">
-<span class="spec-tag">50 Slots</span>
-<span class="spec-tag">CPU 150%</span>
-<span class="spec-tag">RAM 2GB</span>
-<span class="spec-tag">PORT VOICE</span>
-<span class="spec-tag">SINGAPORE</span>
-<span class="spec-tag">Private File</span>
+<span class="spec-tag">30 Slot</span>
+<span class="spec-tag">Intel Xeon Gold</span>
+<span class="spec-tag">AntiDDoS Basic</span>
+<span class="spec-tag">Singapore</span>
 </div>
 </div>
 <div class="item-price">
-<div class="price-amount">Rp 45.000</div>
+<div class="price-amount">Rp25.000</div>
 <div class="price-period">/ bulan</div>
 </div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." rel="noopener noreferrer" target="_blank">Order Paket</a>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP Budget Xeon Gold 30 Slot." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+<div class="list-item">
+<div class="item-info">
+<div class="item-title">50 Slot</div>
+<p class="package-description">Kapasitas lebih besar untuk komunitas yang lebih aktif.</p>
+<div class="item-specs">
+<span class="spec-tag">50 Slot</span>
+<span class="spec-tag">Intel Xeon Gold</span>
+<span class="spec-tag">AntiDDoS Basic</span>
+<span class="spec-tag">Singapore</span>
 </div>
 </div>
-</div><div class="container" id="epyc">
+<div class="item-price">
+<div class="price-amount">Rp40.000</div>
+<div class="price-period">/ bulan</div>
+</div>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP Budget Xeon Gold 50 Slot." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+</div>
+</div>
+<div class="container" id="ryzen">
 <div class="section-header">
-<h2>Hosting SA-MP AMD EPYC PREMIUM</h2>
-<p>Kapasitas multi-core tangguh dengan prosesor AMD EPYC untuk beban berat.</p>
-
+<h2>Hosting SA-MP High Ryzen</h2>
+<p>Paket High Ryzen dengan spesifikasi dan harga mengikuti referensi paket SA:MP MAYERNETWORK. Proteksi jaringan menggunakan Vibeshield.</p>
 </div>
 <div class="price-list">
 <div class="list-item">
 <div class="item-info">
-<div class="item-title">EPYC Standard</div>
+<div class="item-title">SAMP-30 </div>
+<p class="package-description">Untuk development, testing gamemode, dan server komunitas tahap awal.</p>
 <div class="item-specs">
-<span class="spec-tag">75 Slots</span>
-<span class="spec-tag">FULL Unlimited</span>
-<span class="spec-tag">Port Voice</span>
-<span class="spec-tag">Private File</span>
+<span class="spec-tag">CPU 0.3 Core</span>
+<span class="spec-tag">RAM 512MB</span>
+<span class="spec-tag">DISK 1GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
 </div>
 </div>
 <div class="item-price">
-<div class="price-amount">Rp 75.000</div>
+<div class="price-amount">Rp60.000</div>
 <div class="price-period">/ bulan</div>
 </div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." rel="noopener noreferrer" target="_blank">Order EPYC</a>
-</div>
-<div class="list-item featured">
-<div class="item-info">
-<div class="item-title">
-            EPYC Performance <span class="badge-populer">Populer</span>
-</div>
-<div class="item-specs">
-<span class="spec-tag">100 Slots</span>
-<span class="spec-tag">FULL Unlimited</span>
-<span class="spec-tag">Port Voice</span>
-<span class="spec-tag">Private File</span>
-</div>
-</div>
-<div class="item-price">
-<div class="price-amount">Rp 90.000</div>
-<div class="price-period">/ bulan</div>
-</div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." rel="noopener noreferrer" target="_blank">Order EPYC</a>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-30." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
 </div>
 <div class="list-item">
 <div class="item-info">
-<div class="item-title">EPYC Premium 150 Slot</div>
+<div class="item-title">SAMP-50 </div>
+<p class="package-description">Resource awal yang ringkas untuk gamemode ringan dan komunitas kecil.</p>
 <div class="item-specs">
-<span class="spec-tag">150 Slots</span>
-<span class="spec-tag">FULL Unlimited</span>
-<span class="spec-tag">Port Voice</span>
-<span class="spec-tag">Private File</span>
+<span class="spec-tag">CPU 0.3 Core</span>
+<span class="spec-tag">RAM 512MB</span>
+<span class="spec-tag">DISK 1GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
 </div>
 </div>
 <div class="item-price">
-<div class="price-amount">Rp 135.000</div>
+<div class="price-amount">Rp80.000</div>
 <div class="price-period">/ bulan</div>
 </div>
-<a class="btn-buy" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20Hosting%20SA-MP%20EPYC%20Premium%20150%20Slot." rel="noopener noreferrer" target="_blank">Order EPYC</a>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-50." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+<div class="list-item featured">
+<div class="item-info">
+<div class="item-title">SAMP-100 <span class="badge-populer">Populer</span></div>
+<p class="package-description">Pilihan seimbang untuk server roleplay yang mulai berkembang.</p>
+<div class="item-specs">
+<span class="spec-tag">CPU 0.5 Core</span>
+<span class="spec-tag">RAM 1GB</span>
+<span class="spec-tag">DISK 2GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
+</div>
+</div>
+<div class="item-price">
+<div class="price-amount">Rp120.000</div>
+<div class="price-period">/ bulan</div>
+</div>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-100." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+<div class="list-item featured">
+<div class="item-info">
+<div class="item-title">SAMP-200 <span class="badge-populer">Populer</span></div>
+<p class="package-description">Untuk gamemode lebih kompleks, plugin tambahan, dan aktivitas yang lebih tinggi.</p>
+<div class="item-specs">
+<span class="spec-tag">CPU 1 Core</span>
+<span class="spec-tag">RAM 2GB</span>
+<span class="spec-tag">DISK 5GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
+</div>
+</div>
+<div class="item-price">
+<div class="price-amount">Rp220.000</div>
+<div class="price-period">/ bulan</div>
+</div>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-200." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+<div class="list-item">
+<div class="item-info">
+<div class="item-title">SAMP-300 </div>
+<p class="package-description">Resource lebih lega untuk komunitas aktif dan kebutuhan database intensif.</p>
+<div class="item-specs">
+<span class="spec-tag">CPU 1.5 Core</span>
+<span class="spec-tag">RAM 2GB</span>
+<span class="spec-tag">DISK 5GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
+</div>
+</div>
+<div class="item-price">
+<div class="price-amount">Rp300.000</div>
+<div class="price-period">/ bulan</div>
+</div>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-300." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
+</div>
+<div class="list-item">
+<div class="item-info">
+<div class="item-title">SAMP-400 </div>
+<p class="package-description">Paket tertinggi untuk workload berat dan ruang pengembangan lebih besar.</p>
+<div class="item-specs">
+<span class="spec-tag">CPU 2 Core</span>
+<span class="spec-tag">RAM 3GB</span>
+<span class="spec-tag">DISK 10GB</span>
+<span class="spec-tag">NETWORK 10Gbps</span>
+<span class="spec-tag">Vibeshield Protection</span>
+<span class="spec-tag">Ryzen 9 9900X / Ryzen 9 9950X</span>
+<span class="spec-tag">Singapore</span>
+</div>
+</div>
+<div class="item-price">
+<div class="price-amount">Rp400.000</div>
+<div class="price-period">/ bulan</div>
+</div>
+<div class="order-actions"><a class="btn-buy" href="https://wa.me/6283138977096?text=Halo Faqihal Store, saya ingin order Hosting SA-MP High Ryzen SAMP-400." rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="btn-buy btn-discord" href="https://discord.gg/GKhdwNtAfM" rel="noopener noreferrer" target="_blank">Discord Store</a></div>
 </div>
 </div>
 </div>
@@ -1067,7 +1160,9 @@ img{max-width:100%}
     <a class="community-choice" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." target="_blank" rel="noopener noreferrer">
       <span class="community-choice-icon wa">◉</span><span>Order via WhatsApp<small>Chat langsung untuk pemesanan</small></span>
     </a>
-    
+    <a class="community-choice" href="https://discord.gg/GKhdwNtAfM" target="_blank" rel="noopener noreferrer">
+      <span class="community-choice-icon" style="background:#5865f2">⌁</span><span>Order via Discord<small>Gabung Discord Store untuk pemesanan</small></span>
+    </a>
   </div>
   <button class="community-float-trigger" type="button" aria-expanded="false" aria-controls="communityFloatPanel" id="communityFloatTrigger">🛒 Order Sekarang <span aria-hidden="true">⌃</span></button>
 </div>
@@ -1166,14 +1261,14 @@ img{max-width:100%}
   const pages=['hosting','vps','build server'];
   const pageName=document.title.replace(/\s*[|—-].*$/,'').trim()||'layanan';
   const backdrop=document.createElement('div');backdrop.className='order-choice-backdrop';backdrop.id='productOrderChoice';backdrop.setAttribute('role','dialog');backdrop.setAttribute('aria-modal','true');backdrop.setAttribute('aria-labelledby','productOrderTitle');
-  backdrop.innerHTML='<div class="order-choice-dialog"><button type="button" class="order-choice-close" aria-label="Tutup">×</button><h2 id="productOrderTitle">Pilih Metode Order</h2><p id="productOrderDescription">Pilih cara untuk memesan layanan ini.</p><a class="order-choice-option" id="productOrderWhatsApp" href="#" target="_blank" rel="noopener noreferrer"><span class="choice-icon wa">◉</span><span><strong>Order via WhatsApp</strong><small>Chat langsung untuk pemesanan</small></span></a></div>';
+  backdrop.innerHTML='<div class="order-choice-dialog"><button type="button" class="order-choice-close" aria-label="Tutup">×</button><h2 id="productOrderTitle">Pilih Metode Order</h2><p id="productOrderDescription">Pilih cara untuk memesan layanan ini.</p><a class="order-choice-option" id="productOrderWhatsApp" href="#" target="_blank" rel="noopener noreferrer"><span class="choice-icon wa">◉</span><span><strong>Order via WhatsApp</strong><small>Chat langsung untuk pemesanan</small></span></a><a class="order-choice-option" id="productOrderDiscord" href="https://discord.gg/GKhdwNtAfM" target="_blank" rel="noopener noreferrer"><span class="choice-icon dc">⌁</span><span><strong>Order via Discord</strong><small>Gabung Discord Store untuk pemesanan</small></span></a></div>';
   document.body.appendChild(backdrop);
   const wa=backdrop.querySelector('#productOrderWhatsApp');
   function close(){backdrop.classList.remove('is-open');}
   backdrop.querySelector('.order-choice-close').addEventListener('click',close);
   backdrop.addEventListener('click',e=>{if(e.target===backdrop)close();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-  document.querySelectorAll('a.btn-buy').forEach(button=>{
+  document.querySelectorAll('a.btn-buy, a[href*=\"wa.me\"]').forEach(button=>{
     button.addEventListener('click',function(e){
       e.preventDefault();
       const product=(this.textContent||'Order layanan').trim();
