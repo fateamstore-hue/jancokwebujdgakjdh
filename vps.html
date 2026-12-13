@@ -1001,13 +1001,9 @@ img{max-width:100%}
 </footer>
 <div class="community-float-wrap">
   <div class="community-float-panel" id="communityFloatPanel" aria-label="Pilihan pemesanan">
-    <div class="community-float-title">Pilih Metode Order</div>
+    <div class="community-float-title">Order via WhatsApp</div>
     <a class="community-choice" href="https://wa.me/6283138977096?text=Halo%20Faqihal%20Store%2C%20saya%20ingin%20order%20layanan." target="_blank" rel="noopener noreferrer">
       <span class="community-choice-icon wa">◉</span><span>Order via WhatsApp<small>Chat langsung untuk pemesanan</small></span>
-    </a>
-    
-    <a class="community-choice" href="https://discord.gg/GKhdwNtAfM" target="_blank" rel="noopener noreferrer">
-      <span class="community-choice-icon" style="background:#5865f2">⌁</span><span>Order via Discord<small>Gabung Discord Store untuk pemesanan</small></span>
     </a>
   </div>
   <button class="community-float-trigger" type="button" aria-expanded="false" aria-controls="communityFloatPanel" id="communityFloatTrigger">🛒 Order Sekarang <span aria-hidden="true">⌃</span></button>
@@ -1104,28 +1100,16 @@ img{max-width:100%}
 
 <script id="product-order-choice-script">
 (function(){
-  const pages=['hosting','vps','build server'];
-  const pageName=document.title.replace(/\s*[|—-].*$/,'').trim()||'layanan';
-  const backdrop=document.createElement('div');backdrop.className='order-choice-backdrop';backdrop.id='productOrderChoice';backdrop.setAttribute('role','dialog');backdrop.setAttribute('aria-modal','true');backdrop.setAttribute('aria-labelledby','productOrderTitle');
-  backdrop.innerHTML='<div class="order-choice-dialog"><button type="button" class="order-choice-close" aria-label="Tutup">×</button><h2 id="productOrderTitle">Pilih Metode Order</h2><p id="productOrderDescription">Pilih cara untuk memesan layanan ini.</p><a class="order-choice-option" id="productOrderWhatsApp" href="#" target="_blank" rel="noopener noreferrer"><span class="choice-icon wa">◉</span><span><strong>Order via WhatsApp</strong><small>Chat langsung untuk pemesanan</small></span></a></div>';
-  document.body.appendChild(backdrop);
-  const wa=backdrop.querySelector('#productOrderWhatsApp');
-  function close(){backdrop.classList.remove('is-open');}
-  backdrop.querySelector('.order-choice-close').addEventListener('click',close);
-  backdrop.addEventListener('click',e=>{if(e.target===backdrop)close();});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-  document.querySelectorAll('a.btn-buy, a[href*=\"wa.me\"]').forEach(button=>{
-    button.addEventListener('click',function(e){
-      e.preventDefault();
+  const pageName=(document.title||'Faqihal Store').replace(/\s*[-|].*$/, '').trim();
+  document.querySelectorAll('a.btn-buy').forEach(function(button){
+    button.addEventListener('click',function(event){
+      event.preventDefault();
       const product=(this.textContent||'Order layanan').trim();
-      const card=this.closest('.package-card,.pricing-card,.product-card,.service-card,.card,article,section')||this.parentElement;
-      const heading=card&&card.querySelector('h2,h3,h4');
-      const productName=(heading&&heading.textContent.trim())||product;
+      const card=this.closest('.package-card,.pricing-card,.product-card,.price-card,.card,article');
+      const heading=card && card.querySelector('h2,h3,h4,.package-name,.plan-name');
+      const productName=heading ? heading.textContent.trim() : product;
       const message='Halo Faqihal Store, saya ingin order '+productName+' ('+product+') dari halaman '+pageName+'.';
-      wa.href='https://wa.me/6283138977096?text='+encodeURIComponent(message);
-      backdrop.querySelector('#productOrderDescription').textContent='Pilih metode untuk memesan '+productName+'.';
-      backdrop.classList.add('is-open');
-      backdrop.querySelector('.order-choice-close').focus();
+      window.open('https://wa.me/6283138977096?text='+encodeURIComponent(message),'_blank','noopener');
     });
   });
 })();
